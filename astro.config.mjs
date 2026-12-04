@@ -7,7 +7,7 @@ import mdx from '@astrojs/mdx';
 import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 const site = 'example.retirednotout.uk';
-const dirD = 'd:\\OneDrive\\Websites\\Database';
+const dirD = 'd:\\OneDrive\\Websites\\WebsiteDatabase';
 const dirL = 'd:\\OneDrive\\Temp\\Astro.Logs\\example.retirednotout.uk';
 const astroDLL = require('d:/OneDrive/Websites/AstroDotNet/AstroDll/bin/release/net11.0/win-x64/publish/RnoSoftAstroDLL.node') 
 export function BuildInfoWrite(value) {
