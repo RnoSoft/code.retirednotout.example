@@ -1,0 +1,95 @@
+
+.article {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    width: 100%;
+}
+@media screen and (min-width: 480px) {
+    .article {
+        width:100%;
+    }
+}
+@media screen and (min-width: 768px) {
+    .article {
+        width:100%;
+    }
+}
+
+/* --------------------------------------------------------------------------- */
+
+.article .image-left{
+    float: left;
+    margin: 1em 1em 0.25em 0;
+    border: 1px solid black;
+    padding: 0;
+    width: 50%;
+    height:auto;
+}
+    
+.article .image-right {
+    float: right;
+    margin: 1em 0 0.25em 1em;
+    border: 1px solid black;
+    padding: 0;
+    width:50%;
+    height:auto;
+}
+.article .image-centre-landscape {
+    clear: both;
+    display: block;
+    text-align: center;
+    margin: 0.3em auto 0.25em auto;
+    border: 1px solid black;
+    padding: 0;
+    width: 90%;
+    height:auto;
+}
+
+.article .image-centre-portrait {
+    clear: both;
+    display: block;
+    text-align: center;
+    margin: 0.3em auto 0.25em auto;
+    border: 1px solid black;
+    padding: 0;
+    width: 40%;
+    height:auto;
+}
+
+@media screen and (min-width: 480px) {
+    .article .image-left{
+        width: 35%;
+        margin-top: 0.8em;
+    }       
+    .article .image-right {
+        width: 35%;
+        margin-top: 0.8em;
+    }
+
+    .article .image-centre-landscape {
+        width: 80%;
+    }
+    .article .image-centre-portrait {
+        width: 40%;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .article .image-left{
+        width: 30%;
+        margin-top: 1em;
+    }       
+    .article .image-right {
+        width: 30%;
+        margin-top: 1em;
+    }
+
+    .article .image-centre-landscape {
+        width: 70%;
+    }
+    .article .image-centre-portrait {
+        width: 30%;
+    }
+}
+

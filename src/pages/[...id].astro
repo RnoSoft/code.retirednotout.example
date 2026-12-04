@@ -1,0 +1,38 @@
+---
+import { getCollection, render} from "astro:content";
+
+export async function getStaticPaths() {
+    const pages = await getCollection("pages");
+    return pages.map((page: any) => ({
+      params: {id: page.id}, 
+      props: {page} 
+    }));
+
+} 
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+
+import HtmlHeader from '../components/headers-and-footers/HtmlHeader.astro'
+import PageHeader from '../components/headers-and-footers/PageHeader.astro'
+import PageFooter from '../components/headers-and-footers/PageFooter.astro'
+
+---
+<html>
+  <HtmlHeader title={page.data.title} description={page.data.description} pageType={page.data.pageType}/>
+
+  <body class="container">
+
+    <PageHeader urlPath={page.data.slug}/>
+
+    <div class="main-area">
+      <article class="article">
+        <Content />
+      </article>
+    </div>
+
+    <PageFooter urlPath={page.data.slug}/>
+
+  </body>
+</html>
+

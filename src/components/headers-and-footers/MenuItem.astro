@@ -1,0 +1,7 @@
+---
+interface Props {link: string, urlPath: string, text: string }
+const { link, urlPath, text } = Astro.props;   
+let cssClass;  
+if (link == urlPath) { cssClass = "item current"} else {cssClass = "item"};
+---
+<p class={cssClass}><a href={link}>{text}</a></p>

@@ -1,0 +1,13 @@
+---
+interface Props {id: string; slug: string};
+const {id, slug} = Astro.props;   
+import {GetExternalLink} from "../../../astro.config.mjs";
+let url: string = GetExternalLink(id, slug);
+if (typeof url != "string" ) {
+    throw new Error("GetExternalLink(...) did not return a string")
+}
+if (url.length == 0 ) {
+    throw new Error("The external link '" + id + "'does not exist.")
+}
+---
+<a href={url} target="_blank"><slot/></a>

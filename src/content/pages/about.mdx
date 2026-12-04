@@ -1,0 +1,25 @@
+---
+title: 'About Me'
+description: '  What my main interests are.  '
+date: '2026-12-04'
+slug: '/about'
+pageType: 'PageLeft'
+---
+import WebPageDate from '../../components/helpers/WebPageDate.astro'
+import LinkExternal from '../../components/html/LinkExternal.astro'
+import LinkInternal from '../../components/html/LinkInternal.astro'
+import PageImageLeft from '../../components/pages/PageImageLeft.astro'
+import PageImageRight from '../../components/pages/PageImageRight.astro'
+
+
+# About Me
+
+<LinkExternal id="Photography.Software.Affinity" slug={frontmatter.slug}>Click to go to the Affinity Photo Editor website</LinkExternal>.
+
+<LinkExternal id="Camra" slug={frontmatter.slug}>Click to go to the Campaign for Real Ale website</LinkExternal>.
+
+<LinkInternal id="digitising-old-slides-and-negatives" slug={frontmatter.slug}>Click to go to a post about digitising old slides and negatives(note: the post does not exist)</LinkInternal>.
+
+<LinkInternal id="copyright" slug={frontmatter.slug}>Click to go to my copyright page</LinkInternal>.
+
+<WebPageDate date={frontmatter.date} format="DMY"/>

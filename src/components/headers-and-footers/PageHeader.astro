@@ -1,0 +1,17 @@
+---
+interface Props { urlPath: string }
+const {urlPath} = Astro.props;
+import MenuItem from '../../components/headers-and-footers/MenuItem.astro'
+---
+    <header class="header-area">
+      <div class="header-title">  
+        <p class="newSite">This is an example astro website (1.0)</p>    
+        <p class="title"><a href="https:\\retirednotout.uk">Retired Not Out</a>, My Journal</p>    
+      </div>
+
+      <nav class="header-nav">
+        <MenuItem link="/" urlPath={urlPath} text="Home"/>
+        <MenuItem link="/about" urlPath={urlPath} text="About"/>
+        <MenuItem link="/journal" urlPath={urlPath} text="Journal"/>
+      </nav>  
+   </header>

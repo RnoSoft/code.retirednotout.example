@@ -1,0 +1,25 @@
+---
+const { frontmatter } = Astro.props
+import HtmlHeader from '../components/headers-and-footers/HtmlHeader.astro'
+import PageHeader from '../components/headers-and-footers/PageHeader.astro'
+import PageFooter from '../components/headers-and-footers/PageFooter.astro'
+---
+
+<html>
+  <HtmlHeader title={frontmatter.title} description='', pageType="PageLeft"/>
+
+  <body class="container">
+
+    <PageHeader urlPath=''/>
+
+    <div class="main-area">
+      <article class="article">
+        <slot />
+      </article>
+    </div>
+
+    <PageFooter urlPath=''/>
+
+  </body>
+</html>
+

@@ -1,0 +1,13 @@
+---
+interface Props {id: string; slug: string};
+const { id, slug} = Astro.props;   
+import {GetInternalLink} from "../../../astro.config.mjs";
+let url: string = GetInternalLink(id, slug);
+if (typeof url != "string" ) {
+    throw new Error("GetInternalLink(...) did not return a string")
+}
+if (url.length == 0 ) {
+    throw new Error("The internal link '" + id + "'does not exist.")
+}
+---
+<a href={url}><slot/></a>

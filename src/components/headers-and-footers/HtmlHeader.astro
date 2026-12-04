@@ -1,0 +1,23 @@
+---
+interface Props {title: string, description: string, pageType: string }
+const {title, description, pageType} = Astro.props;
+
+let cssSpecific: string
+switch (pageType) {
+  case 'PageLeft':
+    cssSpecific = "/assets/css/page-left.1.0.css"
+    break;
+  default:
+    throw new Error("Expecting the 'pageType' to be one of the following: 'PageLeft', supplied: {pageType}.");
+}
+---
+  <head lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta name="robots" content="noindex">
+    <title>{title}</title>
+    {description.length > 0 && <meta name="description" content={description}/>}
+    <link rel="stylesheet" href="/assets/css/common.1.0.css"/>
+    <link rel="stylesheet" href={cssSpecific}/>
+    <link rel="icon" href="/assets/favicon.ico"/>
+ </head>

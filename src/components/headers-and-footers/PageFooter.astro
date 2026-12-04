@@ -1,0 +1,20 @@
+---
+interface Props { urlPath: string }
+const {urlPath} = Astro.props;
+import MenuItem from '../../components/headers-and-footers/MenuItem.astro'
+---
+    <footer class="footer-area">
+      <nav class="footer-nav">
+        <MenuItem link="/" urlPath={urlPath} text="Home"/>
+        <MenuItem link="/about" urlPath={urlPath} text="About"/>
+        <MenuItem link="/journal" urlPath={urlPath} text="Journal"/>
+        <MenuItem link="/contact" urlPath={urlPath} text="Contact"/>
+        <MenuItem link="/copyright" urlPath={urlPath} text="Copyright"/>
+        <MenuItem link="/info" urlPath={urlPath} text="Info"/>
+      </nav>  
+
+      <div class="footer-text">  
+        <p class="centre">Copyright &copy; 2026 Me. All Rights Reserved</p>
+        <p class="centre">Built With <a href="https://astro.build/">Astro</a>; Hosted By <a href="https://pages.github.com/">GitHub Pages</a></p>
+     </div>
+    </footer>
